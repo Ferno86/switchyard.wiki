@@ -7,6 +7,7 @@
 - [Validation](Validation)
 - [Mobile Ready Demo](Mobile-Ready-Demo)
 - [createAccount Demo](createAccount-Demo)
+- [Templates and other code](Templates-and-other-code)
 
 ## Overview
 Switchyard is a single-page mechanical keyboard storefront built with **React 19**, **Vite**, and **Bootstrap 5**. Visitors can browse products, view a product detail page, choose a switch type and color, add items to a cart, and open a create-account form with client-side validation.
