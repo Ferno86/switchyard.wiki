@@ -1,6 +1,6 @@
 # Mobile Ready Demo
 
-## Large screen (d
+## Large screen (desktop)
 <img width="1899" height="906" alt="home desktop pov" src="https://github.com/user-attachments/assets/7b14d9ed-c903-4fa3-8e89-be3e1ee3c1ca" />
 <img width="1872" height="941" alt="shop desktop pov" src="https://github.com/user-attachments/assets/d234d3df-c3f5-4f0e-80e5-9031883a9c49" />
 
