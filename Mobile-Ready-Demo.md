@@ -19,8 +19,8 @@
 
 ## Custom CSS for responsiveness
 `src/css/styles.css` adds two media queries on top of Bootstrap:
-- `@media (max-width: 767.98px)` – adjustments for tablets and phones (this matches Bootstrap's `md` breakpoint so custom and Bootstrap rules switch at the same width).
-- `@media (max-width: 575.98px)` – extra tightening for small phones.
+- `@media (max-width: 767.98px)` – Adjustments for tablets and phones (this matches Bootstrap's `md` breakpoint so custom and Bootstrap rules switch at the same width).
+- `@media (max-width: 575.98px)` – Extra tightening for small phones.
 
 Other responsive CSS includes `clamp()` for the hero title and keycap font sizes, so text scales smoothly with screen width without needing a breakpoint, and a prefers-reduced-motion rule that turns off transitions for users who ask their device to reduce motion.
 
